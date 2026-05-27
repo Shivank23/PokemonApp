@@ -1,0 +1,12 @@
+@font-face {
+  font-family: 'Pokemon';
+  src: url('Pokemon\ Solid.ttf') format('truetype');
+}
+
+h1 {
+  font-family: 'Pokemon', sans-serif;
+}
+
+body{
+  background-color:aliceblue;
+}
